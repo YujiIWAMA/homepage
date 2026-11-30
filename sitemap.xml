@@ -2,23 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://yujiwa.pages.dev/</loc>
+    <loc>https://yujiwa.net/</loc>
     <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://yujiwa.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://yujiwa.pages.dev/en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yujiwa.net/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yujiwa.net/en"/>
   </url>
   <url>
-    <loc>https://yujiwa.pages.dev/en</loc>
+    <loc>https://yujiwa.net/en</loc>
     <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://yujiwa.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://yujiwa.pages.dev/en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yujiwa.net/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yujiwa.net/en"/>
   </url>
   <url>
-    <loc>https://yujiwa.pages.dev/metacognition</loc>
+    <loc>https://yujiwa.net/metacognition</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
-    <loc>https://yujiwa.pages.dev/news</loc>
+    <loc>https://yujiwa.net/news</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
 </urlset>
