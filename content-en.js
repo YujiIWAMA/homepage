@@ -7,7 +7,7 @@
 const NEWS = [
    {
     date: "2026.12.19",
-    text: "Presented research at the 21th Annual Meeting of Japan Medical e-Learning.",
+    text: "Presented research at the 21st Annual Meeting of Japan Medical e-Learning.",
     link: "",
   },
   {
