@@ -5,6 +5,11 @@
    ========================================================= */
 
 const NEWS = [
+   {
+    date: "2026.12.19",
+    text: "Presented research at the 21th Annual Meeting of Japan Medical e-Learning.",
+    link: "",
+  },
   {
     date: "2026.9.13",
     text: "Spoke as a panelist at the main symposium of the 51st Annual Conference of the Japanese Society for Information and Systems in Education (JSiSE).",
