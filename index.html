@@ -21,6 +21,19 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="style.css">
   <script src="theme.js"></script>
+  <style>
+    /* トップの問い（このページだけのスタイル） */
+    .hero { padding: 96px 0 80px; border-bottom: 1px solid var(--line); }
+    .hero h1 { margin: 0 0 36px; font-family: var(--serif); font-weight: 700; font-size: clamp(27px, 5.2vw, 58px); line-height: 1.7; letter-spacing: .02em; }
+    .hero h1 em { font-style: normal; color: var(--acc); }
+    .hero h1 span { display: inline-block; }
+    .hero .lead { margin: 0 0 36px; font-size: 17px; line-height: 2; color: var(--sub); }
+    .hero .byline { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; font-size: 15px; }
+    .hero .byline strong { font-family: var(--serif); font-size: 28px; letter-spacing: .04em; }
+    .intro { padding-top: 56px; }
+    @media (min-width: 861px) { .intro .photos { margin-top: 40px; } }
+    @media (max-width: 640px) { .hero { padding: 48px 0 44px; } .hero .lead { font-size: 15px; } .hero .byline strong { font-size: 24px; } }
+  </style>
 </head>
 <body id="top">
 
@@ -38,20 +51,22 @@
 
   <main class="wrap">
 
+    <!-- ========== トップの問い（ここは直接書き換え） ========== -->
+    <section class="hero">
+      <h1><em>揺らぎながら</em>、<br>人はどう<span>判断しつづけるのか。</span></h1>
+      <p class="lead">そのとき、思考の中で何が起きているのか。<span style="display:inline-block">そして、それは学べるのか。</span></p>
+      <p class="byline"><strong>岩間 裕司</strong><span>看護師・保健師／博士（知識科学）</span></p>
+    </section>
+
     <!-- ========== プロフィール（ここは直接書き換え） ========== -->
     <section class="intro">
       <div class="profile">
         <span class="label">Profile</span>
-        <h1 class="name">岩間 裕司</h1>
-        <p class="role">博士（知識科学）／看護師・保健師</p>
-
         <p class="affil">
           <strong>防衛医科大学校</strong><br>
           医学教育部 看護学科 地域・在宅看護学講座　講師
           <span class="kw">研究キーワード：メタ認知，VR，情動調整，構成的学習，知識科学</span>
         </p>
-
-        <p class="interest">熟達した専門職が現場で働かせている「見えない思考」を，どうすれば外化・モデル化し，他者が学べる形にできるか．そして，その学びをどう評価するか．この問いに関心があります．</p>
 
         <!-- 経歴：年ごとに1行 -->
         <ul class="career">
